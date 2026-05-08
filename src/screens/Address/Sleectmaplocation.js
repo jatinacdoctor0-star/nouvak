@@ -11,7 +11,7 @@ import {
   TouchableOpacity,
   TextInput,
 } from 'react-native';
-import MapView, { Circle, Marker } from 'react-native-maps';
+import MapView, { Circle, Marker, PROVIDER_GOOGLE } from 'react-native-maps';
 import { GooglePlacesAutocomplete } from 'react-native-google-places-autocomplete';
 import Geolocation from '@react-native-community/geolocation';
 import MainContainer from '../../components/common/MainContainer';
@@ -212,7 +212,12 @@ const Sleectmaplocation = () => {
           </View>
 
           {/* 🗺️ Map */}
-          <MapView ref={mapRef} style={{ flex: 1 }} initialRegion={region}>
+          <MapView
+            provider={PROVIDER_GOOGLE}
+            ref={mapRef}
+            style={{ flex: 1 }}
+            initialRegion={region}
+          >
             {/* 🔵 Service Area Circle */}
             <Circle
               center={{

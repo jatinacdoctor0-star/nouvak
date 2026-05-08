@@ -106,28 +106,11 @@ const BottomNavigation = () => {
                 tintColor: focused ? Colors.primary : Colors.iconGray,
               }}
             />
-          ),
-        }}
-        name="Control"
-        component={Control}
-      /> */}
-      <Tab.Screen
-        options={{
-          tabBarIcon: ({ focused }) => (
-            <Image
-              source={images?.support}
-              style={{
-                width: wp(7),
-                height: wp(7),
-                resizeMode: 'contain',
-                tintColor: focused ? Colors.primary : Colors.iconGray,
-              }}
-            />
-          ),
-        }}
-        name="Support"
-        component={Help}
-      />
+            ),
+            }}
+            name="Control"
+            component={Control}
+            /> */}
       <Tab.Screen
         options={{
           tabBarIcon: ({ focused }) => (
@@ -144,6 +127,23 @@ const BottomNavigation = () => {
         }}
         name="Profile"
         component={Profile}
+      />
+      <Tab.Screen
+        options={{
+          tabBarIcon: ({ focused }) => (
+            <Image
+              source={images?.support}
+              style={{
+                width: wp(7),
+                height: wp(7),
+                resizeMode: 'contain',
+                tintColor: focused ? Colors.primary : Colors.iconGray,
+              }}
+            />
+          ),
+        }}
+        name="Support"
+        component={Help}
       />
     </Tab.Navigator>
   );

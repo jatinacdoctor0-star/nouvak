@@ -41,3 +41,30 @@ SOD 06/05/2026
 1. Notifaction ki Ui banani hey
 2. Get Api lagani he phofile get karne ke liye
 3. Rate US ki Ui bnani Hey
+
+   EOD 06/05/2026
+
+4. notification ki ui ban gai hey
+5. profile get api lag gai hey
+6. rate US ki Ui Bani hey
+7. AMC View Deatil me ek mjor bug tha usko solve kiya
+
+SOD – 07/05/2026
+
+1. Integrate the Profile Edit API.
+2. Implement the Sell Old Boiler API.
+3. Integrate the Rate Us API.
+
+EOD - 07/05/2026
+
+1. profile edit Ki APi full functonalty ke sath. chl rhi but images uploadnhi ho rhe hye kyuki muje bacnkend se key nhi mili
+2. Sell old Boiler Ki Api bhi lag gai hye or full functional h but isme bhi image snhi ja rhe hy
+3. Notifaction get Ki API Bhhi Impleter ho gai he
+
+SOD - 08/05/2026
+
+1. notication Get Notifaction Deatials Api lgani hey
+2. delete Notifiaction Api Lagnani hy
+3. delete All notifaction APi lgani
+4. mark all notifaction as cehck
+5. mark As checked

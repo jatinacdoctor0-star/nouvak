@@ -12,10 +12,12 @@ const TexinputWithLabel = ({
   onChangeText,
   textInputValue,
   editVisible = false,
+  marginTop,
+  marginBottom,
 }) => {
   const [isFocused, setIsFocused] = useState(false);
   return (
-    <View style={{ marginTop: 15 }}>
+    <View style={[{ marginTop: marginTop ?? 15, marginBottom }]}>
       <AppText
         Title={Label}
         style={{

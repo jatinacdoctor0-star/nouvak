@@ -12,6 +12,11 @@ import Colors from '../../constants/Colors';
 import { rf, wp, hp } from '../../utils/Responvie';
 import { Fonts } from '../../constants/Fonts';
 import images from '../../assets/Images/images';
+import TexinputWithLabel from '../common/TexinputWithLabel';
+import ClickToOpenModal from '../common/ClickToOpenModal';
+import SelectorWithModals from '../Modals/SelectorWithModals';
+import { qty } from '../../utils/Hardcodedata';
+import PrimaryButton from '../atoms/PrimaryButton';
 
 const AddressModal = ({
   visible,
@@ -24,6 +29,13 @@ const AddressModal = ({
   onDelete,
   indexloading,
   deletloading,
+  qtyData,
+  qtyInputVisble,
+  DoneButtonvisble,
+  handlesubmit,
+  valueQty,
+  loading,
+  disable,
 }) => {
   const listdata = data?.data;
   return (
@@ -39,6 +51,40 @@ const AddressModal = ({
 
         {/* Bottom Sheet */}
         <View style={styles.modalContainer}>
+          {qtyInputVisble === true ? (
+            <>
+              <View
+                style={{
+                  backgroundColor: Colors?.white,
+                  borderTopLeftRadius: 20,
+                  borderTopRightRadius: 20,
+
+                  alignItems: 'center',
+                  paddingVertical: 7,
+                }}
+              >
+                <AppText
+                  Title={'Enter AC Details'}
+                  style={{
+                    color: Colors?.black,
+                    fontFamily: Fonts?.Jakarta600,
+                    fontSize: rf(15),
+                  }}
+                />
+              </View>
+
+              <SelectorWithModals
+                marginBottom={15}
+                data={qty}
+                onSelect={qtyData}
+                value={valueQty}
+                label={'How many old ACs do you want to sell? '}
+                modalTitle={'Select How Many Sell Old Ac'}
+                downarrowVisible={true}
+              />
+            </>
+          ) : null}
+
           <View style={styles.headerRow}>
             <AppText style={styles.modalTitle} Title={'Add new Address'} />
 
@@ -57,8 +103,10 @@ const AddressModal = ({
                 style={[
                   styles.card,
                   {
-                    borderWidth: item?.isDefault === true && 1,
-                    borderColor: item?.isDefault === true && Colors?.primary,
+                    borderWidth: item?.isDefault ? 1 : 0,
+                    borderColor: item?.isDefault
+                      ? Colors?.primary
+                      : 'transparent',
                   },
                 ]}
               >
@@ -136,6 +184,14 @@ const AddressModal = ({
               </TouchableOpacity>
             )}
           />
+          {DoneButtonvisble === true ? (
+            <PrimaryButton
+              disabled={disable}
+              title={'Done'}
+              onPress={handlesubmit}
+              loading={loading}
+            />
+          ) : null}
         </View>
       </View>
     </Modal>
@@ -157,7 +213,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderTopLeftRadius: 20,
     borderTopRightRadius: 20,
-    maxHeight: hp(50),
+    maxHeight: hp(60),
     paddingBottom: 25,
   },
 

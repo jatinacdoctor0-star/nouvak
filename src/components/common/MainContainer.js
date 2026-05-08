@@ -12,13 +12,13 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import Colors from '../../constants/Colors';
 import { KeyboardAwareScrollView } from 'react-native-keyboard-aware-scroll-view';
-const MainContainer = ({ children }) => {
+const MainContainer = ({ children, padinhh = 12 }) => {
   return (
     <SafeAreaView
       style={{
         backgroundColor: Colors?.background,
         flex: 1,
-        paddingHorizontal: 12,
+        paddingHorizontal: padinhh,
         paddingBottom: 0,
       }}
     >

@@ -8,10 +8,10 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import React from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import MainContainer from '../../components/common/MainContainer';
 import LocationHeader from '../../components/common/LocationHeader';
-import { useNavigation } from '@react-navigation/native';
+import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Colors from '../../constants/Colors';
 import { rf, wp } from '../../utils/Responvie';
@@ -21,9 +21,18 @@ import ProfileCard from '../../components/common/ProfileCard';
 import StatsCard from '../../components/common/StatsCard';
 import { profiledata } from '../../utils/Hardcodedata';
 import * as Animatable from 'react-native-animatable';
-
+import { getMyProfile } from '../../services/userService';
+import images from '../../assets/Images/images';
+import useProfile from '../../hooks/useProfile';
 const Profile = () => {
   const navigation = useNavigation();
+  const { profileData, loading, getProfileDetails } = useProfile();
+
+  useFocusEffect(
+    useCallback(() => {
+      getProfileDetails();
+    }, []),
+  );
   const handleLogout = async () => {
     try {
       // 1. Clear user data
@@ -39,36 +48,39 @@ const Profile = () => {
     }
   };
   const handlepress = item => {
-    // if (item?.screenname === '') {
+    console.log(item, 'kkk');
 
-    // }
     if (item?.screenname === 'Help') {
       navigation?.navigate('Help');
-    }
-    if (item?.screenname === 'logout') {
+    } else if (item?.screenname === 'logout') {
       handleLogout();
     } else if (item?.screenname === 'manageaddress') {
       navigation?.navigate('ManageAddress');
+    } else if (item?.screenname === 'Notification') {
+      navigation?.navigate('Notification');
     } else {
-      Alert?.alert(
+      Alert.alert(
         '🚀 This feature is currently under development. Stay tuned!',
       );
     }
   };
+  console.log(profileData, 'sdasdasdasd');
   return (
     <MainContainer>
       <LocationHeader />
       <ProfileCard
-        name="Hi Jatin"
-        phone="+41 9876543210"
-        image={require('../../assets/Images/Demoprofile.png')}
+        name={profileData?.name || 'User Name'}
+        phone={`${profileData?.countryCode} ${profileData?.phoneNumber}`}
+        image={{
+          uri:
+            profileData?.profilePhoto ||
+            'https://res.cloudinary.com/dfdszaroc/image/upload/v1778138000/user_tf9nts.png',
+        }}
         onPressProfile={() => {
-          Alert?.alert(
-            '🚀 This feature is currently under development. Stay tuned!',
-          );
+          navigation?.navigate('UpadteProfile');
         }}
       />
-      <StatsCard servicesCount={5} earnedAmount={120} />
+      {/* <StatsCard servicesCount={5} earnedAmount={120} /> */}
       <FlatList
         style={styles.list}
         data={profiledata}

@@ -17,7 +17,9 @@ import Requestaquote from '../screens/Requestaqupte/Requestaquote';
 import BookingCompleteScreens from '../screens/Completescreens/BookingCompleteScreens';
 import AMCRequestquote from '../screens/Requestaqupte/AMCRequestquote';
 import ViewamcRequest from '../screens/Requestaqupte/ViewamcRequest';
-
+import UpadteProfile from '../screens/ProfileScreens/UpadteProfile';
+import ViewSellOldBoiler from '../screens/Requestaqupte/ViewSellOldBoiler';
+import Notification from '../screens/ProfileScreens/Notification';
 const Appnavigator = () => {
   const Stack = createNativeStackNavigator();
   return (
@@ -44,6 +46,9 @@ const Appnavigator = () => {
         />
         <Stack.Screen component={AMCRequestquote} name="AMCRequestquote" />
         <Stack.Screen component={ViewamcRequest} name="ViewamcRequest" />
+        <Stack.Screen component={UpadteProfile} name="UpadteProfile" />
+        <Stack.Screen component={ViewSellOldBoiler} name="ViewSellOldBoiler" />
+        <Stack.Screen component={Notification} name="Notification" />
       </Stack.Navigator>
     </NavigationContainer>
   );

@@ -80,9 +80,82 @@ export const getMyCart = async () => {
     };
   }
 };
-export const getMyAddress = async () => {
-  console.log('🔥 My address API calling...');
+export const getBrandList = async () => {
+  try {
+    // const token = await AsyncStorage.getItem('accessToken');
+    const token = await AsyncStorage.getItem('accessToken');
 
+    const response = await fetch(`${baseUrl}/api/v1/user/brand/list`, {
+      method: 'GET',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${token}`,
+      },
+    });
+
+    const data = await response.json();
+
+    console.log('✅ my address Data:', data);
+
+    return {
+      success: true,
+      data: data,
+    };
+  } catch (error) {
+    console.log('❌ Fetch Error:', error);
+
+    return {
+      success: false,
+      message: error.message,
+    };
+  }
+};
+export const deleteNotification = async id => {
+  console.log(id, ',.eri id aa ');
+
+  return apiRequest({
+    method: 'DELETE',
+    url: `${baseUrl}/api/v1/user/notifications`,
+  });
+};
+export const deleteAllNotification = async => {
+  return apiRequest({
+    method: 'DELETE',
+    url: `${baseUrl}/api/v1/user/notifications/${id}`,
+  });
+};
+export const getNotifcation = async () => {
+  try {
+    // const token = await AsyncStorage.getItem('accessToken');
+    const token = await AsyncStorage.getItem('accessToken');
+
+    const response = await fetch(
+      `${baseUrl}/api/v1/user/notifications?page=1&limit=10`,
+      {
+        method: 'GET',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`,
+        },
+      },
+    );
+
+    const data = await response.json();
+
+    return {
+      success: true,
+      data: data,
+    };
+  } catch (error) {
+    console.log('❌ Fetch Error:', error);
+
+    return {
+      success: false,
+      message: error.message,
+    };
+  }
+};
+export const getMyAddress = async () => {
   try {
     // const token = await AsyncStorage.getItem('accessToken');
     const token = await AsyncStorage.getItem('accessToken');
@@ -125,6 +198,13 @@ export const adddefault = async id => {
     url: `/api/v1/user/address/set-default/${id}`,
   });
 };
+export const AddressUpdate = data => {
+  return apiRequest({
+    method: 'PUT',
+    url: '/api/v1/user/update',
+    data,
+  });
+};
 export const checkout = async data => {
   return apiRequest({
     method: 'POST',
@@ -144,4 +224,37 @@ export const createEnquiry = data => {
     url: `/api/v1/user/enquiry/create`,
     data,
   });
+};
+
+export const getMyProfile = async () => {
+  console.log('🔥 My prifle API calling...');
+
+  try {
+    // const token = await AsyncStorage.getItem('accessToken');
+    const token = await AsyncStorage.getItem('accessToken');
+
+    const response = await fetch(`${baseUrl}/api/v1/user/profile`, {
+      method: 'GET',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${token}`,
+      },
+    });
+
+    const data = await response.json();
+
+    console.log('✅ my profile Data:', data);
+
+    return {
+      success: true,
+      data: data,
+    };
+  } catch (error) {
+    console.log('❌ Fetch Error:', error);
+
+    return {
+      success: false,
+      message: error.message,
+    };
+  }
 };

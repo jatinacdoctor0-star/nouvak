@@ -3,7 +3,7 @@ export const profiledata = [
     image: require('../assets/Images/priofleassetrs/notification.png'),
     label: 'Notification',
     rightArrow: require('../assets/Images/rightArrow.png'),
-    screenname: '',
+    screenname: 'Notification',
   },
   {
     image: require('../assets/Images/priofleassetrs/myrequest.png'),
@@ -95,7 +95,120 @@ export const TypeOfOption = [
     label: 'Commercial',
   },
 ];
-
+export const GenderData = [
+  {
+    label: 'Male',
+  },
+  {
+    label: 'Female',
+  },
+  {
+    label: 'Other',
+  },
+];
+export const BoilerData = [
+  {
+    label: 'Combi',
+  },
+  {
+    label: 'System',
+  },
+  {
+    label: 'Conventional',
+  },
+  {
+    label: 'Electric',
+  },
+];
+export const BoilerTechnologyData = [
+  {
+    label: 'Conventional',
+  },
+  {
+    label: 'Condensing',
+  },
+  {
+    label: 'Non -Condensing',
+  },
+  {
+    label: 'Combi',
+  },
+  {
+    label: 'System',
+  },
+  {
+    label: 'Steam',
+  },
+  {
+    label: 'Hot Water',
+  },
+];
+export const ageOfBoiler = [
+  {
+    label: '0-1 year',
+  },
+  {
+    label: '1-3 years',
+  },
+  {
+    label: '3-5 years',
+  },
+  {
+    label: '5+ years',
+  },
+];
+export const BoilerCondition = [
+  {
+    label: 'Bad',
+  },
+  {
+    label: 'Average',
+  },
+  {
+    label: 'Good',
+  },
+  {
+    label: 'Very Good',
+  },
+  {
+    label: 'Working',
+  },
+  {
+    label: 'Non-working',
+  },
+];
+export const qty = [
+  {
+    label: 1,
+  },
+  {
+    label: 2,
+  },
+  {
+    label: 3,
+  },
+  {
+    label: 4,
+  },
+  {
+    label: 5,
+  },
+  {
+    label: 6,
+  },
+  {
+    label: 7,
+  },
+  {
+    label: 8,
+  },
+  {
+    label: 9,
+  },
+  {
+    label: 10,
+  },
+];
 export const ServicesdData = [
   {
     _id: '69cd3cb14329a463784f5c63',

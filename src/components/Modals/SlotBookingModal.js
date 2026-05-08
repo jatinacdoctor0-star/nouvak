@@ -133,43 +133,47 @@ const SlotBookingModal = ({
       <Pressable style={styles.overlay} onPress={onClose}>
         <Pressable style={styles.container} onPress={() => {}}>
           {/* Header */}
-          <View
-            style={[
-              styles.card,
-              {
-                borderWidth: 1,
-                borderColor: Colors?.primary,
-              },
-            ]}
-          >
-            <Image
-              source={images?.deafult}
-              style={{
-                width: wp(15),
-                height: wp(15),
-                position: 'absolute',
-                right: 0,
-              }}
-            />
-
-            <View style={styles.row}>
+          {address && (
+            <View
+              style={[
+                styles.card,
+                {
+                  borderWidth: 1,
+                  borderColor: Colors?.primary,
+                },
+              ]}
+            >
               <Image
-                source={images?.radiocheck}
-                style={{ width: 20, height: 20 }}
-                resizeMode="contain"
+                source={images?.deafult}
+                style={{
+                  width: wp(15),
+                  height: wp(15),
+                  position: 'absolute',
+                  right: 0,
+                }}
               />
 
-              <AppText Title={address?.ownerName} style={styles.name} />
+              <View style={styles.row}>
+                <Image
+                  source={images?.radiocheck}
+                  style={{ width: 20, height: 20 }}
+                  resizeMode="contain"
+                />
 
-              <View style={styles.tag}>
-                <AppText Title={address?.saveAs} style={styles.tagText} />
+                <AppText Title={address?.ownerName} style={styles.name} />
+
+                <View style={styles.tag}>
+                  <AppText Title={address?.saveAs} style={styles.tagText} />
+                </View>
               </View>
+
+              <AppText Title={address?.street} style={styles.street} />
+
+              <AppText Title={address?.landmark} style={styles.landmark} />
             </View>
+          )}
+          {/* Header */}
 
-            <AppText Title={address?.street} style={styles.street} />
-
-            <AppText Title={address?.landmark} style={styles.landmark} />
-          </View>
           <AppText style={styles.title} Title={'Book a slot'} />
 
           {/* Month */}
@@ -360,10 +364,12 @@ const styles = StyleSheet.create({
   dateBox: {
     padding: 10,
     borderWidth: 1,
+    marginBottom: 10,
     borderRadius: 10,
     marginRight: 8,
     alignItems: 'center',
     shadowColor: '#000',
+    backgroundColor: Colors?.white,
     shadowOffset: { width: 0, height: 3 },
     shadowOpacity: 0.2,
     shadowRadius: 4,
@@ -388,6 +394,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderRadius: 12,
     shadowColor: '#000',
+    backgroundColor: Colors?.white,
     shadowOffset: { width: 0, height: 3 },
     shadowOpacity: 0.2,
     shadowRadius: 4,

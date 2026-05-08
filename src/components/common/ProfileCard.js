@@ -21,6 +21,8 @@ const ProfileCard = ({
       <Animatable.Image
         animation={'fadeInLeft'}
         source={image}
+        // resizeMode="contain"
+
         style={styles.profileImage}
       />
 
@@ -63,6 +65,8 @@ const styles = StyleSheet.create({
   profileImage: {
     width: wp(25),
     height: wp(25),
+    borderRadius: 12,
+    // borderWidth: 1,
   },
   rightContainer: {
     marginLeft: 8,

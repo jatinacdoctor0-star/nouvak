@@ -47,13 +47,15 @@ const useLogin = () => {
       phoneNumber: value,
     };
     const res = await request(payload);
-    if (res.success) {
+    if (res.success === true) {
       console.log('Success', res.data);
 
       navigation.navigate('Otp', {
         value,
         res,
       });
+    } else {
+      // Alert?.alert(res?.message);
     }
   };
 
