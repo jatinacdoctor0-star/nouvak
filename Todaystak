@@ -1,0 +1,43 @@
+01/05/2026
+1.Created Payment Summary UI and implemented calculation via backend.
+2.Added service availability check on dashboard based on selected area/location.
+3.Implemented range/area functionality in map.
+4.Integrated API for setting default address.
+5.Integrated checkout API for order placement flow.
+
+SOD 02/05/2026
+
+1. Ek Api Add karni hy proced to check out
+2. Address Delete Api Add karni hey
+
+EOD 02/05/2026
+
+1. Address Delete Api Laga di hey address delte ho rah h
+2. canacliaction policy bna di hey
+3. Proifle me mange address pr kaam kiya hey
+4. Servcei screen pr User ko dikne vala discription bnaya hey
+
+SOD 01/05/2026
+
+1. Add checkOut api lganani hey
+2. Requst a quote 1. Sell Old boiler 2. AMC
+3. select brand List Api
+
+EOD 01/05/2026
+
+1. CheckOut Api Complete Added
+2. Sell Old boilera Ui Ready Api Reamins to be tesetd
+3. Brand List ki api laga di hey
+4. manage Address Flow ready in profile section
+
+EOD 05/05/2026
+
+1. AMC Ui Bnai
+2. AMC API Lgai
+3. HELP screen Bnai
+
+SOD 06/05/2026
+
+1. Notifaction ki Ui banani hey
+2. Get Api lagani he phofile get karne ke liye
+3. Rate US ki Ui bnani Hey

@@ -8,13 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-Nouvak.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-Nouvak.a */; };
+		0FD40CAC47FF47B6B14D8207 /* PlusJakartaSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CDF82F00EF714E63B202699C /* PlusJakartaSans-Bold.ttf */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		421B896F6B484DDA8252664F /* PlusJakartaSans-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7E5107E15D8B4C1EAC1AED78 /* PlusJakartaSans-ExtraLight.ttf */; };
+		4A7E62DD0EA54E50B2B8E9E9 /* PlusJakartaSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8552B8AE1AA94D6EB5172D35 /* PlusJakartaSans-ExtraBold.ttf */; };
+		6B9E8809A3B1445DA4C6D90F /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0D8B2DDD91CE4E01BF3FB79B /* Poppins-SemiBold.ttf */; };
+		6E9D6672327F481A8F028981 /* Poppins-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D33F822C4003467CA0C79446 /* Poppins-ExtraLight.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8E1996BF8D264A9AB353BA1E /* PlusJakartaSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F7EBBF1637114917A8E58156 /* PlusJakartaSans-Medium.ttf */; };
+		915530BBA51641B089276859 /* Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5F0E7F4F57EA4F29AA616083 /* Poppins-Medium.ttf */; };
+		9DBA912FE3564B76A8116174 /* PlusJakartaSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C48B18FA1A6E46078666F2F8 /* PlusJakartaSans-Regular.ttf */; };
+		AB8BBF300E8845699CF8E481 /* PlusJakartaSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 09F8E6743F8C45998415C4F2 /* PlusJakartaSans-SemiBold.ttf */; };
+		B597D0B4855C4611A703958C /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 048563DC3F734493AC33C90F /* Poppins-Bold.ttf */; };
 		BA1112C561FB6C2ADAED0AC4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		C896229D6ACA4559962BAD99 /* Poppins-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 742CA402DDFC4331AA9B9B47 /* Poppins-Black.ttf */; };
+		D21D60B801C443738F77EDE7 /* Poppins-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BED1F45C02D8427EB452DAA4 /* Poppins-ExtraBold.ttf */; };
+		D6BAA6E098C7410BB40DEA7D /* PlusJakartaSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8A21733FC23C40C8B3E95669 /* PlusJakartaSans-Light.ttf */; };
+		DFD9D0B7E30A420F95F75991 /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A17BC9EF39734702A6E19EF1 /* Poppins-Regular.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		048563DC3F734493AC33C90F /* Poppins-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Bold.ttf"; path = "../src/assets/fonts/Poppins-Bold.ttf"; sourceTree = "<group>"; };
+		09F8E6743F8C45998415C4F2 /* PlusJakartaSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-SemiBold.ttf"; path = "../src/assets/fonts/PlusJakartaSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		0D8B2DDD91CE4E01BF3FB79B /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-SemiBold.ttf"; path = "../src/assets/fonts/Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* Nouvak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nouvak.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Nouvak/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Nouvak/Info.plist; sourceTree = "<group>"; };
@@ -22,9 +39,20 @@
 		3B4392A12AC88292D35C810B /* Pods-Nouvak.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nouvak.debug.xcconfig"; path = "Target Support Files/Pods-Nouvak/Pods-Nouvak.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-Nouvak.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nouvak.release.xcconfig"; path = "Target Support Files/Pods-Nouvak/Pods-Nouvak.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-Nouvak.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Nouvak.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F0E7F4F57EA4F29AA616083 /* Poppins-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Medium.ttf"; path = "../src/assets/fonts/Poppins-Medium.ttf"; sourceTree = "<group>"; };
+		742CA402DDFC4331AA9B9B47 /* Poppins-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Black.ttf"; path = "../src/assets/fonts/Poppins-Black.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Nouvak/AppDelegate.swift; sourceTree = "<group>"; };
+		7E5107E15D8B4C1EAC1AED78 /* PlusJakartaSans-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-ExtraLight.ttf"; path = "../src/assets/fonts/PlusJakartaSans-ExtraLight.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Nouvak/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8552B8AE1AA94D6EB5172D35 /* PlusJakartaSans-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-ExtraBold.ttf"; path = "../src/assets/fonts/PlusJakartaSans-ExtraBold.ttf"; sourceTree = "<group>"; };
+		8A21733FC23C40C8B3E95669 /* PlusJakartaSans-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Light.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Light.ttf"; sourceTree = "<group>"; };
+		A17BC9EF39734702A6E19EF1 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Regular.ttf"; path = "../src/assets/fonts/Poppins-Regular.ttf"; sourceTree = "<group>"; };
+		BED1F45C02D8427EB452DAA4 /* Poppins-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraBold.ttf"; path = "../src/assets/fonts/Poppins-ExtraBold.ttf"; sourceTree = "<group>"; };
+		C48B18FA1A6E46078666F2F8 /* PlusJakartaSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Regular.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Regular.ttf"; sourceTree = "<group>"; };
+		CDF82F00EF714E63B202699C /* PlusJakartaSans-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Bold.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Bold.ttf"; sourceTree = "<group>"; };
+		D33F822C4003467CA0C79446 /* Poppins-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraLight.ttf"; path = "../src/assets/fonts/Poppins-ExtraLight.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F7EBBF1637114917A8E58156 /* PlusJakartaSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Medium.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Medium.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +103,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				FFCB029CD3B641D986E1A03C /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +125,27 @@
 				5709B34CF0A7D63546082F79 /* Pods-Nouvak.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		FFCB029CD3B641D986E1A03C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8A21733FC23C40C8B3E95669 /* PlusJakartaSans-Light.ttf */,
+				F7EBBF1637114917A8E58156 /* PlusJakartaSans-Medium.ttf */,
+				D33F822C4003467CA0C79446 /* Poppins-ExtraLight.ttf */,
+				5F0E7F4F57EA4F29AA616083 /* Poppins-Medium.ttf */,
+				09F8E6743F8C45998415C4F2 /* PlusJakartaSans-SemiBold.ttf */,
+				C48B18FA1A6E46078666F2F8 /* PlusJakartaSans-Regular.ttf */,
+				BED1F45C02D8427EB452DAA4 /* Poppins-ExtraBold.ttf */,
+				A17BC9EF39734702A6E19EF1 /* Poppins-Regular.ttf */,
+				048563DC3F734493AC33C90F /* Poppins-Bold.ttf */,
+				742CA402DDFC4331AA9B9B47 /* Poppins-Black.ttf */,
+				CDF82F00EF714E63B202699C /* PlusJakartaSans-Bold.ttf */,
+				0D8B2DDD91CE4E01BF3FB79B /* Poppins-SemiBold.ttf */,
+				7E5107E15D8B4C1EAC1AED78 /* PlusJakartaSans-ExtraLight.ttf */,
+				8552B8AE1AA94D6EB5172D35 /* PlusJakartaSans-ExtraBold.ttf */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -161,6 +211,20 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				BA1112C561FB6C2ADAED0AC4 /* PrivacyInfo.xcprivacy in Resources */,
+				D6BAA6E098C7410BB40DEA7D /* PlusJakartaSans-Light.ttf in Resources */,
+				8E1996BF8D264A9AB353BA1E /* PlusJakartaSans-Medium.ttf in Resources */,
+				6E9D6672327F481A8F028981 /* Poppins-ExtraLight.ttf in Resources */,
+				915530BBA51641B089276859 /* Poppins-Medium.ttf in Resources */,
+				AB8BBF300E8845699CF8E481 /* PlusJakartaSans-SemiBold.ttf in Resources */,
+				9DBA912FE3564B76A8116174 /* PlusJakartaSans-Regular.ttf in Resources */,
+				D21D60B801C443738F77EDE7 /* Poppins-ExtraBold.ttf in Resources */,
+				DFD9D0B7E30A420F95F75991 /* Poppins-Regular.ttf in Resources */,
+				B597D0B4855C4611A703958C /* Poppins-Bold.ttf in Resources */,
+				C896229D6ACA4559962BAD99 /* Poppins-Black.ttf in Resources */,
+				0FD40CAC47FF47B6B14D8207 /* PlusJakartaSans-Bold.ttf in Resources */,
+				6B9E8809A3B1445DA4C6D90F /* Poppins-SemiBold.ttf in Resources */,
+				421B896F6B484DDA8252664F /* PlusJakartaSans-ExtraLight.ttf in Resources */,
+				4A7E62DD0EA54E50B2B8E9E9 /* PlusJakartaSans-ExtraBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -191,9 +255,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Nouvak/Pods-Nouvak-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Nouvak/Pods-Nouvak-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -230,9 +298,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Nouvak/Pods-Nouvak-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Nouvak/Pods-Nouvak-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -259,21 +331,23 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = Y52B7M7TA9;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = Nouvak/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Novak;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.6;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.nouvak;
 				PRODUCT_NAME = Nouvak;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -289,20 +363,22 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = Y52B7M7TA9;
 				INFOPLIST_FILE = Nouvak/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Novak;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.6;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.nouvak;
 				PRODUCT_NAME = Nouvak;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_VERSION = 5.0;

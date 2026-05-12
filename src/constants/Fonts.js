@@ -1,0 +1,15 @@
+export const Fonts = {
+  pop200: 'Poppins-ExtraLight',
+  pop300: 'Poppins-Light',
+  Pop400: 'Poppins-Regular',
+  pop500: 'Poppins-Medium',
+  pop600: 'Poppins-SemiBold',
+  pop700: 'Poppins-Bold',
+  Jakarta200: 'PlusJakartaSans-ExtraLight',
+  Jakarta300: 'PlusJakartaSans-Light',
+  Jakarta400: 'PlusJakartaSans-Regular',
+  Jakarta500: 'PlusJakartaSans-Medium',
+  Jakarta600: 'PlusJakartaSans-SemiBold',
+  Jakarta700: 'PlusJakartaSans-Bold',
+  Jakarta700: 'PlusJakartaSans-ExtraBold',
+};
